@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saveurs d'Afrique - Mets Traditionnels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <img src="thespruceeats_VYSU.jpg" alt=""> <span>Saveurs d'Afrique</span>
+                <style>
+                    .logo{
+                        display: flex;
+                        align-items: center;
+                    }
+                    
+                    .logo img {
+                        width: 50px;
+                        height: 50px;
+                        border-radius: 50%;
+                        margin-right: 10px;
+                    }
+                    .logo span {
+                        font-size: 15px;
+                        font-weight: bold;
+                        
+                    }
+                </style>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#benin">Bénin</a></li>
+                <li><a href="#gabon">Gabon</a></li>
+                <li><a href="#cote-ivoire">Côte d'Ivoire</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button id="adminBtn" class="btn small">Admin</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Section d'accueil -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Saveurs d'Afrique</h1>
+            <p>Découvrez les délices culinaires du Bénin, du Gabon et de la Côte d'Ivoire</p>
+            <button class="btn" onclick="document.getElementById('benin').scrollIntoView({behavior: 'smooth'})">Découvrir</button>
+        </div>
+    </section>
+
+    <!-- Bénin -->
+    <section id="benin" class="country-section">
+        <div class="container">
+            <h2 class="section-title">🇧🇯 Bénin</h2>
+            <p class="section-description">La cuisine béninoise est riche et savoureuse, mêlant traditions africaines et influences métisses.</p>
+            
+            <div class="dishes-grid">
+                <div class="dish-card" data-name="Akassa" data-price="1200">
+                    <img src="Dl2KKxCW0AEY2v8.jpg" alt="Akassa">
+                    <div class="dish-info">
+                        <h3>Akassa</h3>
+                        <p>Pâte de maïs fermenté servie avec une sauce à base de poisson et d'épices.</p>
+                        <div class="meta">
+                            <span class="badge">Plat Principal</span>
+                            <span class="price">1200 XOF</span>
+                        </div>
+                        <div class="actions">
+                            <button class="btn add-to-cart">Ajouter au panier</button>
+                            <button class="btn outline prep-toggle">Voir préparation</button>
+                        </div>
+                        <div class="prep-details hidden">
+                            <h4>Préparation</h4>
+                            <p>Faire fermenter la pâte de maïs, façonner et servir avec une sauce poisson épicée.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dish-card" data-name="Gari" data-price="900">
+                    <img src="eba_de_gari_et_son_accompagnement.webp" alt="Gari">
+                    <div class="dish-info">
+                        <h3>Gari</h3>
+                        <p>Semoule de maïs accompagnée d'une sauce riche aux arachides et légumes.</p>
+                        <div class="meta">
+                            <span class="badge">Plat Principal</span>
+                            <span class="price">900 XOF</span>
+                        </div>
+                        <div class="actions">
+                            <button class="btn add-to-cart">Ajouter au panier</button>
+                            <button class="btn outline prep-toggle">Voir préparation</button>
+                        </div>
+                        <div class="prep-details hidden">
+                            <h4>Préparation</h4>
+                            <p>Préparer la semoule, accompagner d'une sauce arachide mijotée aux légumes.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dish-card" data-name="Fufu" data-price="1000">
+                    <img src="rez_edeka-fufu-rezept-e-h-1-1.avif" alt="Fufu">
+                    <div class="dish-info">
+                        <h3>Fufu</h3>
+                        <p>Pâte épaisse à base de fruits ou de tubercules, servie avec une sauce savoureuse.</p>
+                        <div class="meta">
+                            <span class="badge">Plat Principal</span>
+                            <span class="price">1000 XOF</span>
+                        </div>
+                        <div class="actions">
+                            <button class="btn add-to-cart">Ajouter au panier</button>
+                            <button class="btn outline prep-toggle">Voir préparation</button>
+                        </div>
+                        <div class="prep-details hidden">
+                            <h4>Préparation</h4>
+                            <p>Cuire et écraser les tubercules (ou fruits), former une pâte homogène et servir chaud.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dish-card" data-name="Amiwo" data-price="1300">
+                    <img src="6f470f4265e0cdf7e63c6a946abfd5b5.jpg" alt="Amiwo">
+                    <div class="dish-info">
+                        <h3>Amiwo</h3>
+                        <p>Pâte d'amidon avec une sauce généreuse aux fruits de mer et épices.</p>
+                        <div class="meta">
+                            <span class="badge">Spécialité</span>
+                            <span class="price">1300 XOF</span>
+                        </div>
+                        <div class="actions">
+                            <button class="btn add-to-cart">Ajouter au panier</button>
+                            <button class="btn outline prep-toggle">Voir préparation</button>
+                        </div>
+                        <div class="prep-details hidden">
+                            <h4>Préparation</h4>
+                            <p>Cuisiner la pâte d'amidon, servir avec une sauce tomatée aux fruits de mer.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gabon -->
+    <section id="gabon" class="country-section alternate">
+        <div class="container">
+            <h2 class="section-title">🇬🇦 Gabon</h2>
+            <p class="section-description">La gastronomie gabonaise célèbre les fruits de la mer et les traditions de la forêt équatoriale.</p>
+            
+            <div class="dishes-grid">
+                <div class="dish-card" data-name="Saka-Saka" data-price="800">
+                    <img src="images (1).png" alt="Saka-saka">
+                    <div class="dish-info">
+                        <h3>Saka-Saka</h3>
+                        <p>Feuillesde manioc finement hachées cuites avec arachides et huile de palme.</p>
+                        <div class="meta">
+                            <span class="badge">Accompagnement</span>
+                            <span class="price">800 XOF</span>
+                        </div>
+                        <div class="actions">
+                            <button class="btn add-to-cart">Ajouter au panier</button>
+                            <button class="btn outline prep-toggle">Voir préparation</button>
+                        </div>
+                        <div class="prep-details hidden">
+                            <h4>Préparation</h4>
+                            <p>Hacher les feuilles de manioc, cuire à feu doux avec arachides et huile de palme.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dish-card" data-name="Poisson à la Sauce" data-price="1500">
+                    <img src="poissonsaucetomate-trh5-1200.webp" alt="Poisson à la sauce">
+                    <div class="dish-info">
+                        <h3>Poisson à la Sauce</h3>
+                        <p>Poisson frais préparé dans une sauce onctueuse aux tomates et condiments.</p>
+                        <div class="meta">
+                            <span class="badge">Plat Principal</span>
+                            <span class="price">1500 XOF</span>
+                        </div>
+                        <div class="actions">
+                            <button class="btn add-to-cart">Ajouter au panier</button>
+                            <button class="btn outline prep-toggle">Voir préparation</button>
+                        </div>
+                        <div class="prep-details hidden">
+                            <h4>Préparation</h4>
+                            <p>Nettoyer le poisson, le cuire dans une sauce tomate aux épices et légumes.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dish-card" data-name="Crevettes à la Sauce" data-price="1800">
+                    <img src="image_4601111_20220424_ob_51c05f_cari-crevettes-reunionnais.png" alt="Crevettes à la sauce">
+                    <div class="dish-info">
+                        <h3>Crevettes à la Sauce</h3>
+                        <p>Crevettes succulentes dans une sauce épicée et parfumée aux épices africaines.</p>
+                        <div class="meta">
+                            <span class="badge">Plat Principal</span>
+                            <span class="price">1800 XOF</span>
+                        </div>
+                        <div class="actions">
+                            <button class="btn add-to-cart">Ajouter au panier</button>
+                            <button class="btn outline prep-toggle">Voir préparation</button>
+                        </div>
+                        <div class="prep-details hidden">
+                            <h4>Préparation</h4>
+                            <p>Décortiquer les crevettes, les cuire dans une sauce épicée avec ail et oignon.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dish-card" data-name="Liboke" data-price="1400">
+                    <img src="Liboké.webp" alt="Liboke">
+                    <div class="dish-info">
+                        <h3>Liboke</h3>
+                        <p>Poisson et légumes enveloppés dans des feuilles de bananier et cuits à la vapeur.</p>
+                        <div class="meta">
+                            <span class="badge">Spécialité</span>
+                            <span class="price">1400 XOF</span>
+                        </div>
+                        <div class="actions">
+                            <button class="btn add-to-cart">Ajouter au panier</button>
+                            <button class="btn outline prep-toggle">Voir préparation</button>
+                        </div>
+                        <div class="prep-details hidden">
+                            <h4>Préparation</h4>
+                            <p>Envelopper le poisson et légumes dans des feuilles de bananier, cuire à la vapeur.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Côte d'Ivoire -->
+    <section id="cote-ivoire" class="country-section">
+        <div class="container">
+            <h2 class="section-title">🇨🇮 Côte d'Ivoire</h2>
+            <p class="section-description">La cuisine ivoirienne est généreuse et authentique, reflet de la richesse culturelle du pays.</p>
+            
+            <div class="dishes-grid">
+                <div class="dish-card" data-name="Aloco" data-price="700">
+                    <img src="alloco-poulet-grille.jpg" alt="Aloco">
+                    <div class="dish-info">
+                        <h3>Aloco</h3>
+                        <p>Bananes plantains frites servies avec une sauce piquante aux tomates.</p>
+                        <div class="meta">
+                            <span class="badge">Accompagnement</span>
+                            <span class="price">700 XOF</span>
+                        </div>
+                        <div class="actions">
+                            <button class="btn add-to-cart">Ajouter au panier</button>
+                            <button class="btn outline prep-toggle">Voir préparation</button>
+                        </div>
+                        <div class="prep-details hidden">
+                            <h4>Préparation</h4>
+                            <p>Couper les plantains en rondelles, frire jusqu'à doré et servir avec sauce piquante.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dish-card" data-name="Kédjenou" data-price="1600">
+                    <img src="kedjenou-poulet-cote-ivoire.png" alt="Kédjenou">
+                    <div class="dish-info">
+                        <h3>Kédjenou</h3>
+                        <p>Viande ou poisson braisé avec légumes dans un pot traditionnel hermétique.</p>
+                        <div class="meta">
+                            <span class="badge">Plat Principal</span>
+                            <span class="price">1600 XOF</span>
+                        </div>
+                        <div class="actions">
+                            <button class="btn add-to-cart">Ajouter au panier</button>
+                            <button class="btn outline prep-toggle">Voir préparation</button>
+                        </div>
+                        <div class="prep-details hidden">
+                            <h4>Préparation</h4>
+                            <p>Placer viande et légumes dans un pot hermétique, cuire lentement sans ajouter d'eau.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dish-card" data-name="Foutou" data-price="1100">
+                    <img src="images.png" alt="Foutou">
+                    <div class="dish-info">
+                        <h3>Foutou</h3>
+                        <p>Pâte onctueuse à base de bananes plantains servie avec une sauce riche.</p>
+                        <div class="meta">
+                            <span class="badge">Plat Principal</span>
+                            <span class="price">1100 XOF</span>
+                        </div>
+                        <div class="actions">
+                            <button class="btn add-to-cart">Ajouter au panier</button>
+                            <button class="btn outline prep-toggle">Voir préparation</button>
+                        </div>
+                        <div class="prep-details hidden">
+                            <h4>Préparation</h4>
+                            <p>Cuire et écraser les plantains, former une pâte lisse et servir avec sauce onctueuse.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dish-card" data-name="Attiéké" data-price="950">
+                    <img src="OFFOJY5DZZEQZJVMVZXQCTO2BA.avif" alt="Attiéké">
+                    <div class="dish-info">
+                        <h3>Attiéké</h3>
+                        <p>Semoule de manioc accompagnée de poisson frais et sauce tomate épicée.</p>
+                        <div class="meta">
+                            <span class="badge">Spécialité</span>
+                            <span class="price">950 XOF</span>
+                        </div>
+                        <div class="actions">
+                            <button class="btn add-to-cart">Ajouter au panier</button>
+                            <button class="btn outline prep-toggle">Voir préparation</button>
+                        </div>
+                        <div class="prep-details hidden">
+                            <h4>Préparation</h4>
+                            <p>Préparer la semoule de manioc, accompagner de poisson grillé et sauce tomate.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Restons en Contact</h2>
+            <p>Vous avez des questions ou des suggestions? Écrivez-nous!</p>
+            
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Votre nom" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Votre email" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" placeholder="Votre message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn">Envoyer</button>
+            </form>
+            <div id="formMessage" class="form-message"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p> 2026 Saveurs d'Afrique.</p>
+            <div class="social-links">
+                <a href="#" class="social-icon">Facebook</a>
+                <a href="#" class="social-icon">Instagram</a>
+                <a href="#" class="social-icon">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Cart Button -->
+    <div class="cart-floating" id="cartButton">
+        <span id="cartCount" class="cart-count">0</span>
+        🛒
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Mon Panier</h3>
+            <button class="close-btn" id="closeSidebar">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Votre panier est vide</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <strong>Total:</strong>
+                <span id="cartTotal">0 XOF</span>
+            </div>
+            <button class="btn checkout-btn" id="checkoutBtn">Passer la commande</button>
+        </div>
+    </div>
+
+    <!-- Payment Modal -->
+    <div class="modal" id="paymentModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Sélectionnez votre moyen de paiement</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="payment-methods">
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="mPesa">
+                        <div class="payment-card">
+                            <h4>🇰🇪 M-Pesa</h4>
+                            <p>Kenya</p>
+                        </div>
+                    </label>
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="orangeMoney">
+                        <div class="payment-card">
+                            <h4>🟠 Orange Money</h4>
+                            <p>Afrique de l'Ouest</p>
+                        </div>
+                    </label>
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="mtn">
+                        <div class="payment-card">
+                            <h4>🟡 MTN Mobile Money</h4>
+                            <p>Afrique de l'Ouest</p>
+                        </div>
+                    </label>
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="airtel">
+                        <div class="payment-card">
+                            <h4>🔴 Airtel Money</h4>
+                            <p>Afrique</p>
+                        </div>
+                    </label>
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="ecoCash">
+                        <div class="payment-card">
+                            <h4>🇿🇼 EcoCash</h4>
+                            <p>Zimbabwe</p>
+                        </div>
+                    </label>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="phoneNumber" placeholder="Numéro de téléphone" required>
+                </div>
+                <div id="paymentMessage" class="form-message"></div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn" id="confirmPaymentBtn">Confirmer le paiement</button>
+                <button class="btn secondary" id="cancelPaymentBtn">Annuler</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Modal -->
+    <div class="modal" id="adminModal">
+        <div class="modal-content large">
+            <div class="modal-header">
+                <h2>Panneau Administrateur</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <h3>Commandes Récentes</h3>
+                <div class="orders-list" id="ordersList">
+                    <p>Aucune commande enregistrée</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
